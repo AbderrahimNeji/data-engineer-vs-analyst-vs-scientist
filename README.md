@@ -66,8 +66,8 @@ A shop is losing customers. You play each role in turn, with one `TODO` to compl
 You need Python 3.10 or newer.
 
 ```bash
-git clone https://github.com/AbderrahimNeji/customer-churn-three-roles.git
-cd customer-churn-three-roles
+git clone https://github.com/AbderrahimNeji/data-engineer-vs-analyst-vs-scientist.git
+cd data-engineer-vs-analyst-vs-scientist
 python3 -m venv .venv
 source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
