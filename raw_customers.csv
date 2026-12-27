@@ -1,0 +1,626 @@
+customer_id,plan,monthly_price,months_active,support_tickets,left
+431,basic,10,23,2,1
+564,Premium,35,4,0,0
+126, standard ,20,26,0,0
+561,premium,35,9,9,1
+365,standard,20,32,0,0
+600,Basic,10,20,0,0
+152,basic,10,29,0,0
+338,premium,35,31,0,0
+48,standard,20,34,1,0
+39,premium,35,30,1,0
+599,basic,10,16,0,0
+490,BASIC,10,6,1,1
+147,Premium,35,36,1,0
+227,basic,10,28,4,1
+443, basic ,10,23,0,0
+250,PREMIUM,35,23,1,0
+542,STANDARD,20,28,0,0
+434,basic,10,19,0,0
+332,Standard,20,12,0,1
+462,Basic,10,33,0,0
+47,basic,10,10,0,0
+468,standard,20,32,0,0
+98,BASIC,10,,0,0
+299,Premium,35,23,1,0
+163,BASIC,10,11,1,1
+445,BASIC,10,32,1,0
+233, standard ,20,20,3,0
+228,premium,35,35,1,0
+326,standard,20,22,3,1
+66,BASIC,10,17,0,1
+152,basic,10,29,0,0
+503,Basic,10,22,0,0
+11,standard,20,10,6,1
+482,basic,10,13,3,1
+540,basic,10,34,0,0
+116, premium ,35,1,0,0
+38,BASIC,10,31,4,1
+62,premium,35,21,0,0
+290,basic,10,25,0,0
+120, premium ,35,8,0,0
+451, basic ,10,25,0,0
+282,basic,10,32,1,1
+592,Premium,35,18,1,0
+494,standard,20,33,2,0
+524,basic,10,2,0,0
+442, basic ,10,7,3,1
+285,basic,10,10,2,1
+129, basic ,10,32,1,0
+419,STANDARD,20,10,1,1
+518,basic,10,14,4,1
+484,STANDARD,20,24,1,0
+127,premium,35,13,0,0
+203,premium,35,12,1,1
+583,basic,10,13,0,1
+410,Basic,10,,4,0
+215,basic,10,5,4,1
+3,basic,10,36,1,0
+67,BASIC,10,19,1,0
+305,standard,20,26,3,0
+93,Premium,35,5,3,0
+585,Basic,10,20,0,0
+168, premium ,35,6,1,0
+408,BASIC,10,17,2,1
+184,BASIC,10,5,3,1
+310,basic,10,17,4,1
+591,premium,35,20,0,0
+530,Basic,10,30,1,0
+492,basic,10,18,5,1
+77, premium ,35,18,1,0
+433,Basic,10,10,2,1
+539, premium ,35,15,9,1
+411,basic,10,20,0,0
+515,BASIC,10,31,4,0
+477,Basic,10,14,0,0
+92,Basic,10,,0,0
+106,PREMIUM,35,27,0,0
+271, basic ,10,19,1,0
+485,PREMIUM,35,22,0,0
+276,basic,10,26,0,1
+337,Basic,10,34,3,1
+225,basic,10,32,0,0
+39,premium,35,30,1,0
+9,Basic,10,16,0,0
+460, premium ,35,15,1,0
+213,BASIC,10,8,0,0
+554,premium,35,32,6,0
+217,basic,10,19,1,1
+59,standard,20,33,7,1
+172,basic,10,15,2,1
+26,BASIC,10,25,0,0
+183,premium,35,19,6,0
+188,STANDARD,20,8,3,1
+13,basic,10,6,6,1
+491,Standard,20,28,2,0
+565, standard ,20,20,0,1
+46,Basic,10,35,0,0
+304,BASIC,10,6,0,0
+420,BASIC,10,15,1,0
+528,standard,20,12,0,0
+320,basic,10,30,2,1
+149, premium ,35,12,0,0
+135,BASIC,10,36,7,1
+280,BASIC,10,24,4,1
+264,Standard,20,27,0,0
+292,basic,10,10,7,1
+80,Basic,10,25,3,0
+444,Standard,20,16,0,1
+236,BASIC,10,13,1,0
+493,basic,10,2,0,1
+220,basic,10,27,0,0
+381, basic ,10,7,1,1
+91,Premium,35,19,2,0
+176,Standard,20,27,0,0
+142,Basic,10,2,3,1
+60,basic,10,6,0,1
+454,STANDARD,20,20,1,0
+101,premium,35,18,4,1
+430, premium ,35,31,0,0
+582, basic ,10,13,1,0
+277, premium ,35,4,3,0
+128, standard ,20,19,0,0
+251,basic,10,26,1,1
+249,basic,10,17,0,0
+75, premium ,35,1,0,0
+154,basic,10,,2,0
+146,basic,10,26,3,1
+270,PREMIUM,35,9,0,0
+179,Premium,35,26,0,0
+581,Basic,10,19,1,1
+218,STANDARD,20,28,0,0
+394,Basic,10,,0,1
+232,basic,10,22,1,0
+99,standard,20,26,0,0
+598, basic ,10,14,0,0
+199,STANDARD,20,1,0,0
+3,basic,10,36,1,0
+335,basic,10,14,0,0
+495, basic ,10,6,0,0
+190, premium ,35,24,0,0
+224,STANDARD,20,33,0,0
+54,basic,10,28,0,0
+237,premium,35,18,0,0
+131,BASIC,10,12,1,0
+359,standard,20,6,1,0
+488,premium,35,20,5,1
+156,basic,10,13,2,0
+33,premium,35,15,0,0
+122,premium,35,18,7,1
+380,standard,20,3,2,1
+87,Standard,20,16,2,1
+357,Basic,10,7,0,1
+395,Basic,10,26,1,0
+579,Basic,10,13,1,0
+94,premium,35,14,5,0
+369,Standard,20,34,0,0
+412,basic,10,21,0,0
+382,Basic,10,13,7,1
+425,Standard,20,33,2,0
+188,STANDARD,20,8,3,1
+525,basic,10,32,7,1
+108,Basic,10,5,0,0
+450,basic,10,29,0,0
+439,STANDARD,20,1,0,1
+283,Premium,35,26,1,1
+27,Premium,35,8,0,0
+79, basic ,10,20,0,0
+330,basic,10,4,3,0
+81, basic ,10,3,3,1
+177, premium ,35,33,1,0
+458,basic,10,12,7,1
+42,basic,10,34,3,1
+161, standard ,20,5,0,0
+214,basic,10,2,0,0
+376, basic ,10,6,3,1
+555,Premium,35,30,2,0
+138,premium,35,16,3,0
+588,premium,35,3,0,0
+221,basic,10,35,1,0
+470,Basic,10,29,0,0
+438,Standard,20,17,0,0
+53,Basic,10,29,0,0
+373, standard ,20,19,0,0
+596,BASIC,10,6,3,1
+390,basic,10,13,1,1
+436,BASIC,10,21,1,0
+284,basic,10,31,3,0
+6,BASIC,10,7,1,1
+76,BASIC,10,20,0,1
+569,premium,35,26,6,1
+456, basic ,10,29,2,1
+590,BASIC,10,,0,0
+312,basic,10,26,5,1
+298, basic ,10,19,3,0
+191,standard,20,6,1,1
+181,Standard,20,33,0,0
+51,Basic,10,18,1,0
+113,standard,20,9,2,1
+578,basic,10,21,1,0
+538,BASIC,10,17,0,0
+546,BASIC,10,,1,0
+20, basic ,10,17,0,1
+346,PREMIUM,35,34,0,0
+440,standard,20,16,0,0
+73, basic ,10,6,2,1
+548,Standard,20,21,0,0
+521,Standard,20,7,3,1
+239,Standard,20,,0,0
+370, basic ,10,27,4,1
+342,Basic,10,19,4,0
+502, basic ,10,23,3,1
+541,premium,35,12,2,0
+448, standard ,20,1,0,0
+288,Basic,10,6,0,1
+353,basic,10,23,0,0
+262,basic,10,36,3,0
+117,premium,35,16,3,1
+111,Standard,20,13,4,1
+293,PREMIUM,35,31,1,0
+297,standard,20,1,0,1
+535,Standard,20,30,7,1
+399,Basic,10,,0,0
+19,basic,10,,0,1
+510,standard,20,25,1,0
+34,STANDARD,20,31,0,0
+543,STANDARD,20,23,2,0
+388,standard,20,26,4,0
+247,Standard,20,34,0,0
+206,BASIC,10,22,4,0
+15,premium,35,23,0,0
+226,Basic,10,21,0,0
+223,basic,10,1,0,1
+171,Premium,35,21,0,0
+255,PREMIUM,35,12,1,0
+520,BASIC,10,10,8,1
+504,STANDARD,20,36,8,1
+132, basic ,10,11,0,1
+100, standard ,20,17,1,0
+572,standard,20,14,1,1
+29, basic ,10,34,0,0
+452,Basic,10,31,0,0
+378,STANDARD,20,32,0,0
+366,BASIC,10,11,1,1
+471,basic,10,32,0,0
+417,PREMIUM,35,23,5,1
+245,basic,10,3,0,1
+269,basic,10,,1,0
+441, basic ,10,19,1,0
+109,premium,35,22,9,1
+489,STANDARD,20,17,2,0
+130,premium,35,4,0,0
+208,standard,20,14,0,0
+8,STANDARD,20,30,1,0
+45, standard ,20,30,2,0
+200,premium,35,34,2,0
+387, basic ,10,,0,1
+16,Standard,20,9,2,1
+566,PREMIUM,35,32,2,0
+326,standard,20,22,3,1
+544,basic,10,18,1,0
+118,basic,10,30,0,0
+170,premium,35,13,0,0
+334,Basic,10,6,3,1
+151,STANDARD,20,19,0,0
+289,standard,20,4,2,1
+472,STANDARD,20,25,4,0
+343,basic,10,34,3,1
+240,Basic,10,28,2,0
+21, standard ,20,9,2,1
+575,basic,10,3,0,1
+274, standard ,20,13,0,0
+500,basic,10,21,1,0
+536,Premium,35,16,3,0
+577,basic,10,10,6,1
+229, basic ,10,35,2,0
+424,Standard,20,34,0,0
+475,Premium,35,31,7,1
+315,standard,20,23,0,0
+112,Basic,10,25,0,0
+473,standard,20,29,0,0
+522,standard,20,26,4,0
+37,Standard,20,6,3,1
+69,basic,10,33,1,0
+12, standard ,20,22,2,0
+486,premium,35,33,1,0
+41,premium,35,,0,0
+586,STANDARD,20,24,0,0
+49,basic,10,16,0,1
+403,STANDARD,20,36,0,0
+115,Basic,10,9,0,0
+345,basic,10,2,0,0
+537,BASIC,10,26,8,1
+463, basic ,10,31,3,1
+317,BASIC,10,21,3,0
+570,premium,35,8,0,0
+409,premium,35,33,0,0
+306,Premium,35,24,4,0
+362, premium ,35,13,1,0
+196, standard ,20,35,0,0
+474,premium,35,3,3,1
+145, standard ,20,21,1,0
+64,basic,10,5,0,1
+459,Standard,20,7,0,0
+123,BASIC,10,36,0,0
+574,standard,20,29,2,0
+377,standard,20,,7,1
+68, basic ,10,17,0,1
+368,basic,10,27,0,0
+314,basic,10,24,7,0
+321,basic,10,5,6,1
+498,premium,35,22,0,0
+549,PREMIUM,35,6,0,0
+464, basic ,10,4,1,1
+121, standard ,20,15,3,1
+294, standard ,20,19,0,0
+2,Basic,10,33,0,0
+258, standard ,20,,1,1
+35,Standard,20,24,0,0
+507, basic ,10,8,0,1
+560,basic,10,13,2,1
+174,basic,10,10,0,0
+110,BASIC,10,6,0,1
+69,basic,10,33,1,0
+563,STANDARD,20,6,0,1
+371,Premium,35,26,7,1
+584,standard,20,3,1,1
+406,Premium,35,16,0,0
+467,STANDARD,20,1,3,1
+587,premium,35,7,3,1
+527,basic,10,23,7,1
+173,basic,10,14,0,0
+497,basic,10,14,0,0
+367,basic,10,34,1,0
+205,premium,35,12,0,0
+175, basic ,10,21,0,0
+392,premium,35,28,3,1
+397,STANDARD,20,1,5,1
+573,premium,35,7,0,1
+325,basic,10,18,1,1
+557,BASIC,10,26,1,0
+331,basic,10,29,3,1
+85, premium ,35,17,0,0
+553,Basic,10,22,4,1
+57,PREMIUM,35,33,1,0
+212,basic,10,26,2,1
+506,standard,20,10,9,1
+50, basic ,10,5,1,1
+447,Premium,35,6,8,1
+36,basic,10,31,2,0
+125,PREMIUM,35,24,0,0
+136,standard,20,28,0,0
+432,Basic,10,22,2,1
+309,basic,10,17,5,1
+182,basic,10,2,4,0
+510,standard,20,25,1,0
+291,Premium,35,4,0,0
+426,basic,10,28,2,0
+22, basic ,10,30,5,1
+7, basic ,10,4,2,1
+476,basic,10,24,0,0
+133,BASIC,10,20,2,1
+63,BASIC,10,18,6,1
+323,standard,20,15,1,0
+148,Basic,10,17,2,1
+272,STANDARD,20,19,0,0
+595, basic ,10,1,0,1
+393,standard,20,,2,1
+461,basic,10,27,2,0
+141, standard ,20,18,0,0
+40,basic,10,2,0,0
+211, basic ,10,2,1,1
+558,premium,35,30,0,0
+287,basic,10,29,2,1
+353,basic,10,23,0,0
+241,BASIC,10,12,2,1
+275,Basic,10,3,1,1
+435,Standard,20,20,0,0
+479, standard ,20,15,0,0
+23,premium,35,26,0,0
+162,premium,35,7,3,0
+82,basic,10,34,3,0
+534,Basic,10,4,1,1
+210, premium ,35,22,2,0
+523,basic,10,1,0,1
+231,STANDARD,20,11,1,0
+319,premium,35,25,0,0
+105, basic ,10,19,1,0
+58,standard,20,2,0,0
+137,Premium,35,,0,0
+242,basic,10,27,0,0
+198,PREMIUM,35,7,0,1
+164,PREMIUM,35,4,0,0
+202, basic ,10,10,1,1
+511,BASIC,10,5,3,1
+134,premium,35,11,0,1
+571,premium,35,12,0,0
+56,basic,10,26,4,1
+207, standard ,20,36,2,0
+225,basic,10,32,0,0
+165,Basic,10,24,2,1
+318,Premium,35,7,1,0
+102, standard ,20,10,0,0
+244,Basic,10,21,3,1
+159,STANDARD,20,,0,0
+140, standard ,20,24,0,0
+96,Standard,20,8,2,1
+356, basic ,10,3,4,1
+580,premium,35,8,0,0
+398,Standard,20,32,8,1
+197,standard,20,31,0,1
+153,basic,10,21,0,0
+499,Standard,20,32,9,1
+28,STANDARD,20,6,0,0
+483,standard,20,16,4,0
+349,Basic,10,15,0,0
+88,premium,35,5,1,0
+267,standard,20,30,1,0
+379,Premium,35,34,3,0
+158,BASIC,10,7,2,1
+84, premium ,35,29,1,0
+32,standard,20,15,2,0
+414,STANDARD,20,9,3,1
+265,premium,35,30,5,0
+103,Standard,20,28,4,0
+72,STANDARD,20,4,4,1
+178,Premium,35,16,1,0
+513,BASIC,10,17,2,1
+407,basic,10,20,6,1
+25,basic,10,35,0,0
+423, standard ,20,6,1,0
+254,Premium,35,23,3,0
+295,Basic,10,10,2,1
+517,Basic,10,11,0,0
+83,BASIC,10,6,0,1
+166,basic,10,28,5,1
+143,premium,35,17,5,0
+354,basic,10,5,0,1
+185,Standard,20,30,0,0
+508,standard,20,24,2,0
+496,basic,10,1,0,1
+195,BASIC,10,2,0,1
+328,STANDARD,20,8,0,1
+593,BASIC,10,33,0,0
+413,STANDARD,20,33,3,0
+44,standard,20,17,1,0
+333,basic,10,9,4,1
+209,BASIC,10,13,6,1
+281,standard,20,20,0,1
+216,basic,10,,0,0
+14,STANDARD,20,,0,0
+279,Basic,10,7,2,0
+422,BASIC,10,16,2,1
+568,basic,10,18,0,0
+550,standard,20,3,2,1
+391, basic ,10,2,0,1
+322,Basic,10,25,4,1
+144,basic,10,1,3,1
+329,STANDARD,20,16,5,1
+302,basic,10,35,3,0
+383,STANDARD,20,34,3,1
+89,BASIC,10,5,2,1
+201,basic,10,,0,0
+24,basic,10,29,0,0
+261, premium ,35,35,0,0
+296,basic,10,25,1,0
+301,Basic,10,17,1,1
+97,Basic,10,1,6,1
+74,standard,20,16,2,1
+533,standard,20,25,9,1
+480, basic ,10,10,0,1
+4, basic ,10,26,0,0
+338,premium,35,31,0,0
+551,STANDARD,20,27,1,0
+531,Standard,20,26,1,0
+18,Standard,20,27,9,1
+235,standard,20,13,0,0
+384,BASIC,10,20,1,1
+524,basic,10,2,0,0
+374,Standard,20,1,3,1
+516,Basic,10,20,0,0
+457,Premium,35,24,1,0
+263,basic,10,34,0,0
+547,basic,10,1,1,1
+160,BASIC,10,1,3,1
+539, premium ,35,15,9,1
+532,premium,35,25,4,0
+286,Basic,10,,0,1
+61,BASIC,10,28,4,1
+350, basic ,10,25,2,0
+514,premium,35,18,0,0
+428,basic,10,16,1,1
+449,Standard,20,5,2,1
+30,basic,10,34,0,0
+529,BASIC,10,,3,0
+355,premium,35,26,3,0
+187,basic,10,18,2,0
+253,premium,35,30,9,1
+256,standard,20,21,1,0
+336,Basic,10,1,0,0
+465,premium,35,20,0,0
+31,standard,20,34,1,0
+347, basic ,10,3,0,1
+415,PREMIUM,35,9,6,1
+268,STANDARD,20,2,0,1
+481,standard,20,34,1,0
+193,STANDARD,20,1,3,1
+352,premium,35,21,3,0
+324,basic,10,12,2,1
+364,premium,35,26,0,0
+339, standard ,20,3,0,1
+157,STANDARD,20,33,4,0
+186,standard,20,33,0,0
+303,standard,20,34,0,0
+273,Standard,20,33,0,0
+455,basic,10,20,4,1
+340,standard,20,34,5,0
+78, basic ,10,17,3,1
+427, basic ,10,3,6,1
+260,basic,10,15,0,0
+155,BASIC,10,29,5,1
+386, basic ,10,27,0,0
+104,Basic,10,6,0,0
+361, basic ,10,35,0,0
+257,standard,20,10,5,1
+466,basic,10,8,5,1
+252,basic,10,31,2,0
+107,basic,10,20,1,0
+180,premium,35,33,1,0
+1, standard ,20,10,1,1
+10, premium ,35,19,2,1
+401, standard ,20,26,1,0
+209,BASIC,10,13,6,1
+194,premium,35,27,1,0
+519,PREMIUM,35,12,1,1
+327,premium,35,8,0,0
+512,premium,35,,5,1
+316,Basic,10,17,3,1
+562, basic ,10,34,8,1
+360,BASIC,10,19,5,1
+230,Standard,20,21,1,0
+172,basic,10,15,2,1
+372,Standard,20,8,1,0
+155,BASIC,10,29,5,1
+341, basic ,10,21,3,0
+556,basic,10,29,1,1
+400,basic,10,,0,1
+189,premium,35,36,1,0
+385,premium,35,11,1,0
+43,basic,10,2,0,1
+222,STANDARD,20,11,1,0
+124,basic,10,32,4,0
+248, basic ,10,26,1,0
+552, premium ,35,9,5,1
+418,Basic,10,3,1,1
+453,basic,10,26,7,1
+192, standard ,20,20,2,0
+278,Basic,10,6,0,0
+91,Premium,35,19,2,0
+567, basic ,10,21,0,1
+300,Basic,10,15,0,1
+34,STANDARD,20,31,0,0
+251,basic,10,26,1,1
+404,premium,35,3,0,1
+363,PREMIUM,35,31,3,1
+86,BASIC,10,34,0,0
+219,Standard,20,21,3,0
+559,basic,10,7,1,0
+344, basic ,10,12,0,1
+150,basic,10,35,4,0
+594, basic ,10,9,5,1
+12, standard ,20,22,2,0
+421,STANDARD,20,1,0,0
+429,standard,20,27,0,0
+487,Basic,10,9,0,0
+114,BASIC,10,25,1,0
+17,Premium,35,26,1,0
+501,standard,20,11,0,1
+308, basic ,10,3,0,0
+5,STANDARD,20,27,0,0
+313,Basic,10,6,6,1
+437,Basic,10,3,0,0
+348,standard,20,8,0,0
+234,BASIC,10,16,2,1
+90,basic,10,1,1,1
+416,Standard,20,27,0,0
+389, premium ,35,36,1,0
+351,premium,35,4,3,1
+405,basic,10,6,0,1
+402,Standard,20,26,2,0
+492,basic,10,18,5,1
+589,BASIC,10,27,1,0
+144,basic,10,1,3,1
+243,Premium,35,31,1,0
+576,STANDARD,20,36,2,0
+469,standard,20,8,0,0
+203,premium,35,12,1,1
+246, basic ,10,,1,0
+238,Premium,35,30,0,0
+259,BASIC,10,14,6,1
+70, premium ,35,32,1,0
+119,basic,10,3,2,1
+545,premium,35,12,3,1
+307, basic ,10,21,2,1
+526,BASIC,10,35,1,0
+396, basic ,10,16,0,1
+446,Basic,10,10,2,1
+169,standard,20,19,0,0
+417,PREMIUM,35,23,5,1
+478,PREMIUM,35,25,6,1
+55,Basic,10,24,0,0
+311,Basic,10,4,0,1
+266, basic ,10,11,4,1
+139,premium,35,5,3,1
+509,standard,20,16,1,0
+505,standard,20,9,0,0
+167,standard,20,30,3,1
+597, premium ,35,26,2,0
+358,basic,10,19,0,0
+95, basic ,10,34,0,0
+422,BASIC,10,16,2,1
+375,Standard,20,12,1,0
+52,BASIC,10,34,4,0
+204,Premium,35,35,0,0
+65,premium,35,18,2,1
+340,standard,20,34,5,0
+71,basic,10,15,0,0
