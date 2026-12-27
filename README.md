@@ -13,7 +13,7 @@ I made it because I didn't clearly see the difference myself, and I think many p
 | **Common tools** | Python, SQL, Airflow, Spark | SQL, Excel, Power BI, Tableau | Python, statistics, scikit-learn |
 
 ```mermaid
-flowchart LR
+flowchart TD
     A[Messy data] --> B[Data engineer] --> C[Clean table]
     C --> D[Data analyst] --> E[Report: what happened?]
     C --> F[Data scientist] --> G[Model: what will happen?]
