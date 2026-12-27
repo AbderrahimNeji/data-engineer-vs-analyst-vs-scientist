@@ -122,4 +122,4 @@ Which of the three exercises did you enjoy most? That is a good first clue.
 
 ---
 
-The customer data is made up. This exercise was prepared with the help of an AI assistant.
+The customer data is made up.
